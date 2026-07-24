@@ -1,0 +1,12 @@
+node_modules/
+dist/
+src-tauri/target/
+target/
+.DS_Store
+.test-artifacts/
+*.log
+*.partial
+*.pcm
+.env
+.env.*
+!.env.example
