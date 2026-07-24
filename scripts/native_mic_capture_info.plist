@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key>
+  <string>com.darrenmoore.voiceflow.capture-diagnostic</string>
+  <key>CFBundleName</key>
+  <string>VoiceFlow Capture Diagnostic</string>
+  <key>CFBundleVersion</key>
+  <string>1</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>VoiceFlow uses this diagnostic to compare the native microphone path with its packaged capture path.</string>
+</dict>
+</plist>
